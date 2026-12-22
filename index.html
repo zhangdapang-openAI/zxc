@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#100f25">
+<title>无限进化 · 永夜猎场</title>
+<link rel="stylesheet" href="night.css">
+</head>
+<body>
+<main id="root">
+  <section id="lobby">
+    <div id="sky"></div>
+    <div id="sparks"></div>
+    <h1><canvas id="logo" width="80" height="21" aria-label="无限进化"></canvas>
+      <span>永夜猎场</span>
+    </h1>
+    <div id="figure"><canvas width="32" height="32" id="bigHero"></canvas></div>
+    <div id="record" class="darkbar"></div>
+    <section class="frame" id="select">
+      <h2><i></i>选择猎人<i></i></h2>
+      <div id="choices"></div>
+      <div id="bio"></div>
+      <button class="gold" id="start">开始狩猎</button>
+    </section>
+  </section>
+  <canvas id="arena" aria-label="永夜猎场战斗区域" hidden></canvas>
+  <section id="hud" hidden>
+    <div class="xp"><div id="progress"></div></div>
+    <div class="hp plate"><b id="lv"></b><div><i id="life"></i><b id="points"></b></div></div>
+    <div id="stats" class="darkbar"></div>
+    <div id="clock"><strong id="time"></strong><span id="next"></span><div id="bossbar" hidden><i></i></div></div>
+    <div id="streak" hidden></div>
+    <div id="gear"></div>
+    <div id="notices"><div id="banner"></div><div id="upgrade"></div></div>
+    <div id="rush"><div></div></div>
+    <div id="pad" hidden><div></div></div>
+  </section>
+  <nav id="nav">
+    <button id="help" class="square" aria-label="玩法说明" title="玩法说明"></button>
+    <button id="sound" class="square"></button>
+    <button id="full" class="square" title="全屏" aria-label="全屏"></button>
+    <button id="pause" class="square" title="暂停 (Esc)" aria-label="暂停" hidden></button>
+  </nav>
+  <div id="shade" hidden>
+    <section id="panel" class="frame" role="dialog" aria-modal="true" aria-labelledby="headline" tabindex="-1">
+      <button id="close" class="square" aria-label="关闭"></button>
+      <h2 id="headline"></h2><div id="body"></div>
+    </section>
+  </div>
+</main>
+<script src="heroes.js"></script>
+<script src="fiends.js"></script>
+<script src="terrain.js"></script>
+<script src="music.js"></script>
+<script src="hunt.js"></script>
+<script src="paint.js"></script>
+<script src="sign.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
